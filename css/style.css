@@ -62,6 +62,9 @@ img {
 /* nav section */
 header {
   background-color: var(--primaryColor);
+  position: fixed;
+  width: 100%;
+  z-index: 5;
 }
 header .navbar {
   display: flex;
@@ -90,3 +93,60 @@ header .navbar .navMenu {
   background-color: var(--secondaryColor);
 }
 /* end  nav section */
+
+/* herro section */
+.heroSection {
+  min-width: var(--site-max-width);
+  background-color: var(--primaryColor);
+}
+.heroSection .sectionContent {
+  display: flex;
+  justify-content: space-between;
+  min-height: 100vh;
+  align-items: center;
+  color: var(--whiteColor);
+}
+.heroSection .heroDetails .title {
+  font-size: var(---font-size-xxl);
+  color: var(--secondaryColor);
+  font-family: "Miniver", sans-serif;
+}
+.heroSection .heroDetails .subtitle {
+  font-size: var(---font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  max-width: 70%;
+  margin-top: 8px;
+}
+.heroSection .heroDetails .description {
+  max-width: 70%;
+  font-size: var(---font-size-m);
+  margin: 24px 0 40px;
+}
+.heroSection .sectionContent .buttons {
+  display: flex;
+  gap: 24px;
+}
+.heroSection .sectionContent .button {
+  padding: 10px 24px;
+  border: 2px solid transparent;
+  color: var(--primaryColor);
+  background-color: var(--secondaryColor);
+  border-radius: var(--border-radius-m);
+  font-weight: var(--font-weight-medium);
+  transition: 0.3s linear;
+}
+.heroSection .sectionContent .button:hover,
+.heroSection .sectionContent .button.contactUs {
+  color: var(--whiteColor);
+  background-color: transparent;
+  border-color: var(--whiteColor);
+}
+.heroSection .sectionContent .button.contactUs:hover {
+  color: var(--primaryColor);
+  background-color: var(--secondaryColor);
+  border-color: var(--secondaryColor);
+}
+.heroSection .heroImageWrpper {
+  max-width: 500px;
+  margin-right: 30px;
+}
