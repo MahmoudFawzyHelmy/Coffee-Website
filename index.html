@@ -8,6 +8,11 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
     />
+    <!-- Link swiper cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
     <!-- main css file -->
     <link rel="stylesheet" href="css/style.css" />
     <title>Coffee Website</title>
@@ -59,7 +64,6 @@
           </div>
         </div>
       </section>
-
       <!-- About Section -->
       <section class="aboutSection">
         <div class="sectionContent">
@@ -155,6 +159,65 @@
         </ul>
       </div>
     </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonialsSection">
+      <h2 class="sectionTitle">testimonials</h2>
+      <div class="sectioContent">
+        <div class="sliderContent swiper">
+          <div class="sliderWrapper">
+            <ul class="testimonialsLits swiper-wrapper">
+              <li class="testmonial swiper-slide">
+                <img src="images/user-1.jpg" alt="User" class="userImage" />
+                <h3 class="name">Sara Johnasan</h3>
+                <i class="feedback">
+                  "Loved the French roast. Perfectly balanced and rich. Will
+                  order again!"
+                </i>
+              </li>
+              <li class="testmonial swiper-slide">
+                <img src="images/user-2.jpg" alt="User" class="userImage" />
+                <h3 class="name">James Wilson</h3>
+                <i class="feedback">
+                  "Great espresso blend! Smooth and bold flavor. Fast shipping
+                  too! "
+                </i>
+              </li>
+              <li class="testmonial swiper-slide">
+                <img src="images/user-3.jpg" alt="User" class="userImage" />
+                <h3 class="name">Michae1 Brown</h3>
+                <i class="feedback">
+                  "Fantastic mocha flavor. Fresh and aromatic. Quick shipping!"
+                </i>
+              </li>
+              <li class="testmonial swiper-slide">
+                <img src="images/user-4.jpg" alt="User" class="userImage" />
+                <h3 class="name">Emily Harris</h3>
+                <i class="feedback">
+                  "Exce11ent quality! Fresh beans and quick delivery. Highly
+                  recomend.
+                </i>
+              </li>
+              <li class="testmonial swiper-slide">
+                <img src="images/user-5.jpg" alt="User" class="userImage" />
+                <h3 class="name">Anthony Thompson</h3>
+                <i class="feedback">
+                  "Best decaf I've tried! Smooth and flavorful. Arrived
+                  promptly."
+                </i>
+              </li>
+            </ul>
+            <div class="swiper-pagination"></div>
+            <div class="swiperButton swiper-button-prev"></div>
+            <div class="swiperButton swiper-button-next"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Swiper js -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <!-- main js file -->
     <script src="js/main.js"></script>
   </body>
 </html>

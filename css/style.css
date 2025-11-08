@@ -249,6 +249,50 @@ header .navbar .navMenu {
 .menuSection .menuList .menuItem .text {
   font-size: var(--font-size-m);
 }
+
+/* Testmonials */
+.testimonialsSection {
+  padding: 50px 0 100px;
+  background-color: var(--lightPinkColor);
+}
+.testimonialsSection .testmonial {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 35px;
+  text-align: center;
+}
+.testimonialsSection .sliderContent .testimonialsSection {
+  margin: 0 60px 50px;
+  overflow: hidden;
+}
+.testimonialsSection .testmonial .userImage {
+  width: 180px;
+  height: 180px;
+  border-radius: var(--border-radius-circle);
+  object-fit: cover;
+}
+.testimonialsSection .testmonial .name {
+  font-size: var(--font-size-m);
+  margin: 16px 0;
+}
+.testimonialsSection .testmonial .feedback {
+  line-height: 25px;
+}
+.testimonialsSection .swiper-pagination .swiper-pagination-bullet {
+  width: 15px;
+  height: 15px;
+  opacity: 1;
+  background-color: var(--secondaryColor);
+}
+.testimonialsSection .swiperButton {
+  color: var(--secondaryColor);
+  transition: 0.3s ease;
+  margin-top: -50px;
+}
+.testimonialsSection .swiperButton:hover {
+  color: var(--primaryColor);
+}
 /* responsive media query for max width 1024 */
 @media screen and (max-width: 1024px) {
   .menuSection .menuList {
@@ -365,5 +409,11 @@ header .navbar .navMenu {
   }
   .menuSection .menuList .menuItem {
     width: 100%;
+  }
+  .testimonialsSection .sliderWrapper {
+    margin: 0 0 30px;
+  }
+  .testimonialsSection .swiperButton {
+    display: none;
   }
 }
