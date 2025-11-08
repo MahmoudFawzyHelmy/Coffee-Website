@@ -212,6 +212,53 @@ header .navbar .navMenu {
 .aboutSection .socilaLinkList .socialLink:hover {
   color: var(--secondaryColor);
 }
+
+/* Menu Section Styles */
+
+.menuSection {
+  background-color: var(--darkColor);
+  color: var(--whiteColor);
+  padding: 3.125rem 0 6.25rem;
+}
+.menuSection .menuList {
+  display: flex;
+  gap: 6.875rem;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+.menuSection .menuList .menuItem {
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  width: calc(100% / 3 - 110px);
+  align-items: center;
+  flex-direction: column;
+}
+.menuSection .menuList .menuItem .menuImage {
+  max-width: 83%;
+  aspect-ratio: 1;
+  margin-bottom: 0.9375rem;
+  object-fit: contain;
+}
+.menuSection .menuList .menuItem .name {
+  margin: 0.75rem 0;
+  font-size: var(--font-size-l);
+  font-weight: var(--font-weight-semibold);
+}
+.menuSection .menuList .menuItem .text {
+  font-size: var(--font-size-m);
+}
+/* responsive media query for max width 1024 */
+@media screen and (max-width: 1024px) {
+  .menuSection .menuList {
+    gap: 3.75rem;
+  }
+  .menuSection .menuList .menuItem {
+    width: calc(100% / 3 - 60px);
+  }
+}
+
 /* responsive media query for max width 900 */
 @media screen and (max-width: 900px) {
   :root {
@@ -298,5 +345,25 @@ header .navbar .navMenu {
     align-items: center;
     width: 100%;
     height: 100%;
+  }
+
+  .menuSection .menuList {
+    gap: 1.875rem;
+  }
+  .menuSection .menuList .menuItem {
+    width: calc(100% / 2 - 30px);
+  }
+  .menuSection .menuList .menuItem .menuImage {
+    max-width: 12.5rem;
+  }
+}
+
+/* responsive media query for max width 634 */
+@media screen and (max-width: 634px) {
+  .menuSection .menuList {
+    gap: 3.75rem;
+  }
+  .menuSection .menuList .menuItem {
+    width: 100%;
   }
 }
