@@ -20,11 +20,11 @@
 
   /* Font Size */
   --font-size-s: 0.9rem;
-  ---font-size-n: 1rem;
-  ---font-size-m: 1.12rem;
-  ---font-size-1: 1.5rem;
-  ---font-size-xl: 2rem;
-  ---font-size-xxl: 2.3rem;
+  --font-size-n: 1rem;
+  --font-size-m: 1.12rem;
+  --font-size-l: 1.5rem;
+  --font-size-xl: 2rem;
+  --font-size-xxl: 2.3rem;
 
   /* font weight */
   --font-weight-normal: 400;
@@ -59,7 +59,21 @@ img {
   max-width: var(--site-max-width);
   margin: 0 auto;
 }
-
+.sectionTitle {
+  text-align: center;
+  text-transform: uppercase;
+  padding: 3.75rem 0 6.25rem;
+  font-size: var(--font-size-xl);
+}
+.sectionTitle::after {
+  content: "";
+  width: 5rem;
+  height: 0.3125rem;
+  display: block;
+  background-color: var(--secondaryColor);
+  margin: 0.625rem auto;
+  border-radius: var(--border-radius-m);
+}
 /* nav section */
 header {
   background-color: var(--primaryColor);
@@ -79,13 +93,13 @@ header .navbar .navMenu {
 }
 .navbar .navLogo .logoText {
   color: var(--whiteColor);
-  font-size: var(---font-size-xl);
+  font-size: var(--font-size-xl);
   font-weight: var(--font-weight-semibold);
 }
 .navbar .navMenu .navLink {
   color: var(--whiteColor);
   padding: 10px 18px;
-  font-size: var(---font-size-m);
+  font-size: var(--font-size-m);
   border-radius: var(--border-radius-m);
   transition: 0.3s linear;
 }
@@ -111,19 +125,19 @@ header .navbar .navMenu {
   color: var(--whiteColor);
 }
 .heroSection .heroDetails .title {
-  font-size: var(---font-size-xxl);
+  font-size: var(--font-size-xxl);
   color: var(--secondaryColor);
   font-family: "Miniver", sans-serif;
 }
 .heroSection .heroDetails .subtitle {
-  font-size: var(---font-size-xl);
+  font-size: var(--font-size-xl);
   font-weight: var(--font-weight-semibold);
   max-width: 70%;
   margin-top: 8px;
 }
 .heroSection .heroDetails .description {
   max-width: 70%;
-  font-size: var(---font-size-m);
+  font-size: var(--font-size-m);
   margin: 24px 0 40px;
 }
 .heroSection .sectionContent .buttons {
@@ -155,13 +169,56 @@ header .navbar .navMenu {
   margin-right: 30px;
 }
 
+/* About Section */
+.aboutSection {
+  padding: 7.5rem 0;
+  background-color: var(--lightPinkColor);
+}
+.aboutSection .sectionContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 3.125rem;
+}
+.aboutSection .sectionContent .aboutImageWrapper .AboutImage {
+  width: 25rem;
+  height: 25rem;
+  border-radius: var(--border-radius-circle);
+  object-fit: cover;
+}
+.aboutSection .aboutDetails .sectionTitle {
+  padding: 0;
+}
+.aboutSection .aboutDetails {
+  max-width: 50%;
+}
+.aboutSection .aboutDetails .text {
+  line-height: 1.875rem;
+  margin: 50px 0 30px;
+  text-align: center;
+  font-size: var(--font-size-m);
+}
+.aboutSection .sectionContent .aboutDetails .socilaLinkList {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.875rem;
+}
+.aboutSection .socilaLinkList .socialLink {
+  color: var(--primaryColor);
+  font-size: var(--font-size-l);
+  transition: 0.3s ease;
+}
+.aboutSection .socilaLinkList .socialLink:hover {
+  color: var(--secondaryColor);
+}
 /* responsive media query for max width 900 */
 @media screen and (max-width: 900px) {
   :root {
     --font-size-m: 1rem;
     --font-size-l: 1.3rem;
     --font-size-xl: 1.5rem;
-    --font-size-xxl: 18rem;
+    --font-size-xxl: 1.8rem;
   }
 
   body.showMobileMenu header::before {
@@ -220,7 +277,8 @@ header .navbar .navMenu {
     justify-content: center;
     padding: 30px 20px 20px;
   }
-  .heroSection .heroDetails :is(.subtitle, .description) {
+  .heroSection .heroDetails :is(.subtitle, .description),
+  .aboutSection .aboutDetails {
     max-width: 100%;
   }
   .heroSection .heroDetails .buttons {
@@ -229,5 +287,16 @@ header .navbar .navMenu {
   .heroSection .heroImageWrpper {
     max-width: 16.875rem;
     margin-right: 0;
+  }
+  .aboutSection .sectionContent {
+    flex-direction: column-reverse;
+    gap: 4.375rem;
+  }
+  .aboutSection .sectionContent .aboutImageWrapper .AboutImage {
+    max-width: 250px;
+    aspect-ratio: 1;
+    align-items: center;
+    width: 100%;
+    height: 100%;
   }
 }
