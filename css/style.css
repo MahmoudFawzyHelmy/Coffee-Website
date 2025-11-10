@@ -293,6 +293,88 @@ header .navbar .navMenu {
 .testimonialsSection .swiperButton:hover {
   color: var(--primaryColor);
 }
+
+/* Gallery Section */
+.gallerySection {
+  padding: 50px 50px 100px;
+  text-align: center;
+  margin: auto;
+}
+.gallerySection .galleryList {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.gallerySection .galleryList .listItem {
+  width: calc(100% / 3 - 2rem);
+  overflow: hidden;
+  border-radius: var(--border-radius-m);
+}
+.gallerySection .listItem .galleryImage {
+  width: 100%;
+  height: 100%;
+  cursor: zoom-in;
+  transition: 0.3s ease;
+}
+.gallerySection .listItem:hover .galleryImage {
+  transform: scale(1.3);
+}
+
+/* Contact Section */
+.contactSection {
+  background-color: var(--lightPinkColor);
+  padding: 50px 0 100px;
+}
+.contactSection .sectionContent {
+  display: flex;
+  gap: 48px;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+.contactSection .sectionContent .contactInfo {
+  display: flex;
+  gap: 23px;
+  align-items: center;
+  margin: 20px 0;
+}
+.contactSection .sectionContent .contactInfo i {
+  font-size: var(--font-size-m);
+}
+.contactSection .contactForm {
+  max-width: 50%;
+}
+.contactSection .contactForm .formInput {
+  width: 100%;
+  height: 50px;
+  border-radius: var(--border-radius-s);
+  margin-bottom: 16px;
+  background-color: var(--whiteColor);
+  padding: 0 16px;
+  border: 1px solid var(--meduimGrayColor);
+  outline: none;
+}
+.contactSection .contactForm .formInput:focus {
+  border: 1px solid var(--secondaryColor);
+}
+.contactSection .contactForm textarea.formInput {
+  height: 100px;
+  resize: vertical;
+  padding-top: 12px;
+}
+.contactSection .contactForm .submitBtn {
+  background-color: var(--primaryColor);
+  padding: 10px 16px;
+  color: var(--whiteColor);
+  border-radius: var(--border-radius-m);
+  margin-top: 10px;
+  transition: 0.3s ease;
+  border: 1px solid var(--primaryColor);
+}
+.contactSection .contactForm .submitBtn:hover {
+  background-color: transparent;
+  color: var(--primaryColor);
+}
 /* responsive media query for max width 1024 */
 @media screen and (max-width: 1024px) {
   .menuSection .menuList {
@@ -369,7 +451,8 @@ header .navbar .navMenu {
     padding: 30px 20px 20px;
   }
   .heroSection .heroDetails :is(.subtitle, .description),
-  .aboutSection .aboutDetails {
+  .aboutSection .aboutDetails,
+  .contactSection .sectionContent .contactForm {
     max-width: 100%;
   }
   .heroSection .heroDetails .buttons {
@@ -400,6 +483,16 @@ header .navbar .navMenu {
   .menuSection .menuList .menuItem .menuImage {
     max-width: 12.5rem;
   }
+  .gallerySection .galleryList {
+    gap: 30px;
+  }
+  .gallerySection .galleryList .listItem {
+    width: calc(100% / 2 - 30px);
+  }
+  .contactSection .sectionContent {
+    flex-direction: column-reverse;
+    align-items: center;
+  }
 }
 
 /* responsive media query for max width 634 */
@@ -407,7 +500,9 @@ header .navbar .navMenu {
   .menuSection .menuList {
     gap: 3.75rem;
   }
-  .menuSection .menuList .menuItem {
+  .menuSection .menuList .menuItem,
+  .gallerySection .galleryList .listItem,
+  .contactSection .sectionContent .contactForm {
     width: 100%;
   }
   .testimonialsSection .sliderWrapper {
