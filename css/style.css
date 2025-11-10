@@ -7,6 +7,7 @@
   padding: 0;
   box-sizing: border-box;
   font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
 }
 
 :root {
@@ -256,6 +257,7 @@ header .navbar .navMenu {
   background-color: var(--lightPinkColor);
 }
 .testimonialsSection .testmonial {
+  user-select: none;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -374,6 +376,37 @@ header .navbar .navMenu {
 .contactSection .contactForm .submitBtn:hover {
   background-color: transparent;
   color: var(--primaryColor);
+}
+
+/* Footer Section */
+.footerSection {
+  padding: 20px 0;
+  background-color: var(--darkColor);
+}
+.footerSection .sectionContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footerSection :where(.copyRightText, .socialLink, .policyLink) {
+  transition: 0.3s ease;
+  color: var(--whiteColor);
+}
+.footerSection .socilaLinkList {
+  display: flex;
+  gap: 1.875rem;
+}
+.footerSection .socilaLinkList .socialLink {
+  font-size: var(--font-size-l);
+}
+.footerSection .socilaLinkList .socialLink:hover,
+.footerSection .policyText .policyLink:hover {
+  color: var(--secondaryColor);
+}
+.footerSection .policyText .seperator {
+  color: var(--whiteColor);
+  font-size: var(--font-size-l);
+  margin: 0 8px;
 }
 /* responsive media query for max width 1024 */
 @media screen and (max-width: 1024px) {
@@ -510,5 +543,9 @@ header .navbar .navMenu {
   }
   .testimonialsSection .swiperButton {
     display: none;
+  }
+  .footerSection .sectionContent {
+    flex-direction: column;
+    gap: 20px;
   }
 }

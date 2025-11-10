@@ -1,7 +1,14 @@
+const navLink = document.querySelectorAll(".navMenu .navLink");
 const menuCloseButton = document.querySelector("#menuCloseButton");
 const menuOpenButton = document.querySelector("#menuOpenButton");
 menuOpenButton.addEventListener("click", () => {
   document.body.classList.toggle("showMobileMenu");
+});
+
+navLink.forEach((link) => {
+  link.addEventListener("click", () => {
+    document.body.classList.remove("showMobileMenu");
+  });
 });
 
 menuCloseButton.addEventListener("click", () => {

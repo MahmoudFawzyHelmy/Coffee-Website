@@ -26,12 +26,18 @@
         </a>
         <ul class="navMenu">
           <button id="menuCloseButton" class="fas fa-times"></button>
-          <li class="navItem"><a href="#" class="navLink">Home</a></li>
-          <li class="navItem"><a href="#" class="navLink">About</a></li>
-          <li class="navItem"><a href="#" class="navLink">Menu</a></li>
-          <li class="navItem"><a href="#" class="navLink">Testimonials</a></li>
-          <li class="navItem"><a href="#" class="navLink">Gallery</a></li>
-          <li class="navItem"><a href="#" class="navLink">Contact</a></li>
+          <li class="navItem"><a href="#home" class="navLink">Home</a></li>
+          <li class="navItem"><a href="#about" class="navLink">About</a></li>
+          <li class="navItem"><a href="#menu" class="navLink">Menu</a></li>
+          <li class="navItem">
+            <a href="#testimonials" class="navLink">Testimonials</a>
+          </li>
+          <li class="navItem">
+            <a href="#gallery" class="navLink">Gallery</a>
+          </li>
+          <li class="navItem">
+            <a href="#contact" class="navLink">Contact</a>
+          </li>
         </ul>
         <button id="menuOpenButton" class="fas fa-bars"></button>
       </nav>
@@ -39,7 +45,7 @@
 
     <main>
       <!-- hero section -->
-      <section class="heroSection">
+      <section class="heroSection" id="home">
         <div class="sectionContent">
           <div class="heroDetails">
             <h2 class="title">Best Coffee</h2>
@@ -66,7 +72,7 @@
       </section>
 
       <!-- About Section -->
-      <section class="aboutSection">
+      <section class="aboutSection" id="about">
         <div class="sectionContent">
           <div class="aboutImageWrapper">
             <img src="images/about-image.jpg" alt="About" class="AboutImage" />
@@ -96,7 +102,7 @@
       </section>
 
       <!-- Menu Section -->
-      <section class="menuSection">
+      <section class="menuSection" id="menu">
         <h2 class="sectionTitle">Our Menu</h2>
         <div class="sectionContent">
           <ul class="menuList">
@@ -163,7 +169,7 @@
       </section>
 
       <!-- Testimonials Section -->
-      <section class="testimonialsSection">
+      <section class="testimonialsSection" id="testimonials">
         <h2 class="sectionTitle">testimonials</h2>
         <div class="sectioContent">
           <div class="sliderContent swiper">
@@ -219,7 +225,7 @@
       </section>
 
       <!-- Gallery Section -->
-      <section class="gallerySection">
+      <section class="gallerySection" id="gallery">
         <h2 class="sectionTitle">Gallery</h2>
         <div class="galleryContent">
           <ul class="galleryList">
@@ -270,7 +276,7 @@
       </section>
 
       <!-- Contact Section -->
-      <section class="contactSection">
+      <section class="contactSection" id="contact">
         <h2 class="sectionTitle">Contact Us</h2>
         <div class="sectionContent">
           <ul class="contactInfoList">
@@ -312,6 +318,32 @@
             ></textarea>
             <button class="submitBtn" type="submit">Send Message</button>
           </form>
+        </div>
+      </section>
+
+      <!-- Footer Section -->
+      <section class="footerSection">
+        <div class="sectionContent">
+          <p class="copyRightText">
+            © 2025 Coffee Website. All rights reserved.
+          </p>
+
+          <div class="socilaLinkList">
+            <a href="#" class="socialLink">
+              <i class="fa-brands fa-facebook"></i
+            ></a>
+            <a href="#" class="socialLink">
+              <i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="#" class="socialLink">
+              <i class="fa-brands fa-x-twitter"></i
+            ></a>
+          </div>
+          <p class="policyText">
+            <a href="#" class="policyLink">Privacy Policy</a>
+            <span class="seperator">.</span>
+            <a href="#" class="policyLink">Terms of Service</a>
+          </p>
         </div>
       </section>
     </main>
